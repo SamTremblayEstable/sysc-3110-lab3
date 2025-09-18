@@ -1,16 +1,18 @@
 import java.util.HashMap;
-import java.util.List;
 import java.util.Map;
 
 public class AddressBook {
     Map<String ,BuddyInfo> buddies;
 
-    public AddressBook(List<BuddyInfo> buddies){
+    public AddressBook(Iterable<BuddyInfo> buddies){
         this.buddies = new HashMap<String, BuddyInfo>();
 
         for (BuddyInfo b: buddies){
             this.buddies.put(b.getName(), b);
         }
+    }
+    public AddressBook (){
+        this.buddies = new HashMap<>();
     }
 
     public void addBuddy(BuddyInfo b){
