@@ -26,4 +26,10 @@ public class AddressBook {
     public void removeBuddy(String name){
         buddies.remove(name);
     }
+
+    public void listBuddies(){
+        for (String name: this.buddies.keySet()){
+            System.out.println(name);
+        }
+    }
 }
