@@ -1,6 +1,11 @@
 import java.util.HashMap;
 import java.util.Map;
 
+/**
+* @author Samuel Tremblay Estable
+*/
+
+
 public class AddressBook {
     Map<String ,BuddyInfo> buddies;
 
